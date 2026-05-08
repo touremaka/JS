@@ -38,3 +38,9 @@ if (a || b) {
 } else {
   console.log("pas ok")
 }
+
+// operateur de coalescence nulle
+
+const user = {}
+let username = user.name || "Guest"
+console.log(username) // Guest
